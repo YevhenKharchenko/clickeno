@@ -1,0 +1,86 @@
+.gallery-section {
+  background: #be1f19;
+
+  @include media(desktop) {
+  }
+}
+
+.gallery-bg-wrapper {
+  padding-top: 64px;
+  padding-bottom: 64px;
+  max-width: 375px;
+  margin-left: auto;
+  margin-right: auto;
+  background-image: url(../img/gallery/gallery-bg-mob.jpg);
+  background-repeat: no-repeat;
+  background-position: top center;
+  background-size: cover;
+  overflow: hidden;
+
+  @include media(desktop) {
+    padding-top: 80px;
+    padding-bottom: 80px;
+    max-width: 1440px;
+    background-image: url(../img/gallery/gallery-bg-desk.jpg);
+  }
+}
+
+.gallery-container {
+  @include media(desktop) {
+  }
+}
+
+.gallery-title {
+  @include media(desktop) {
+  }
+}
+
+.gallery-text {
+  font-family: 'Baloo 2', sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 1.4;
+  text-align: center;
+  color: #fff;
+  margin-bottom: 48px;
+
+  @include media(desktop) {
+    max-width: 416px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 64px;
+  }
+}
+
+.gallery-swiper-container {
+  max-width: 240px;
+  margin-left: auto;
+  margin-right: auto;
+
+  @include media(desktop) {
+    max-width: 1440px;
+  }
+}
+
+.gallery-swiper-container.show {
+  visibility: visible;
+}
+
+.gallery-swiper-wrapper {
+  @include media(desktop) {
+  }
+}
+
+.gallery-slide {
+  width: 100%;
+  max-width: 240px;
+
+  @include media(desktop) {
+    max-width: 304px;
+  }
+}
+
+.gallery-img {
+  @include media(desktop) {
+  }
+}

@@ -1,0 +1,123 @@
+.play-section {
+}
+
+.play-bg-wrapper {
+  padding-top: 64px;
+  padding-bottom: 64px;
+  max-width: 375px;
+  margin-left: auto;
+  margin-right: auto;
+  background-image: url(../img/play/play-bg-mob.png);
+  background-repeat: no-repeat;
+  background-position: top center;
+  background-size: auto;
+
+  @include media(desktop) {
+    padding-top: 80px;
+    padding-bottom: 80px;
+    max-width: 1440px;
+    background-image: url(../img/play/play-bg-desk.png);
+  }
+}
+
+.play-container {
+  @include media(desktop) {
+  }
+}
+
+.play-title {
+  @include media(desktop) {
+  }
+}
+
+.play-text {
+  font-family: 'Baloo 2', sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 1.4;
+  text-align: center;
+  color: #fff;
+  margin-bottom: 48px;
+
+  @include media(desktop) {
+    max-width: 416px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 173px;
+  }
+}
+
+.play-list {
+  background: #ffd04e;
+  border: 4px solid #513c07;
+  border-radius: 12px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+
+  @include media(desktop) {
+    padding: 20px 28px;
+    flex-direction: row;
+    justify-content: center;
+    align-items: start;
+    max-width: max-content;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+.play-list-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+
+  @include media(desktop) {
+    padding-top: 83px;
+    padding-top: 98px;
+    gap: 0;
+    max-width: 236px;
+    position: relative;
+  }
+}
+
+.play-item-text {
+  font-family: 'Baloo 2', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.4;
+  text-align: center;
+  color: #513902;
+
+  @include media(desktop) {
+  }
+}
+
+.play-img {
+  @include media(desktop) {
+    position: absolute;
+    top: -70%;
+  }
+}
+
+.play-img1 {
+  @include media(desktop) {
+  }
+}
+
+.play-img2 {
+  @include media(desktop) {
+  }
+}
+
+.play-img3 {
+  @include media(desktop) {
+  }
+}
+
+.play-img4 {
+  @include media(desktop) {
+  }
+}

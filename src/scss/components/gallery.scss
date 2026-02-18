@@ -1,5 +1,5 @@
 .gallery-section {
-  background: #be1f19;
+  background: #daf5e5;
 
   @include media(desktop) {
   }
@@ -18,8 +18,8 @@
   overflow: hidden;
 
   @include media(desktop) {
-    padding-top: 80px;
-    padding-bottom: 80px;
+    padding-top: 120px;
+    padding-bottom: 120px;
     max-width: 1440px;
     background-image: url(../img/gallery/gallery-bg-desk.jpg);
   }
@@ -31,29 +31,16 @@
 }
 
 .gallery-title {
-  @include media(desktop) {
-  }
-}
-
-.gallery-text {
-  font-family: 'Baloo 2', sans-serif;
-  font-weight: 500;
-  font-size: 18px;
-  line-height: 1.4;
-  text-align: center;
-  color: #fff;
+  font-size: 60px;
   margin-bottom: 48px;
 
   @include media(desktop) {
-    max-width: 416px;
-    margin-left: auto;
-    margin-right: auto;
     margin-bottom: 64px;
   }
 }
 
 .gallery-swiper-container {
-  max-width: 240px;
+  max-width: 343px;
   margin-left: auto;
   margin-right: auto;
 
@@ -72,11 +59,13 @@
 }
 
 .gallery-slide {
+  box-shadow: 8px 8px 16px 0 rgba(111, 111, 111, 0.25);
+  border-radius: 12px;
   width: 100%;
-  max-width: 240px;
+  max-width: 343px;
 
   @include media(desktop) {
-    max-width: 304px;
+    max-width: 640px;
   }
 }
 

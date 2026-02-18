@@ -1,6 +1,4 @@
 .features-section {
-  @include media(desktop) {
-  }
 }
 
 .features-bg-wrapper {
@@ -15,8 +13,8 @@
   background-size: auto;
 
   @include media(desktop) {
-    padding-top: 80px;
-    padding-bottom: 80px;
+    padding-top: 120px;
+    padding-bottom: 120px;
     max-width: 1440px;
     background-image: url(../img/features/features-bg-desk.png);
   }
@@ -28,85 +26,80 @@
 }
 
 .features-title {
+  margin-bottom: 48px;
+
   @include media(desktop) {
     margin-bottom: 64px;
   }
 }
 
-.features-content-wrapper {
+.features-list {
+  box-shadow: 8px 8px 16px 0 rgba(111, 111, 111, 0.25);
+  background: #fff;
+  border-radius: 26px;
+  padding: 40px 0px;
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 24px;
 
   @include media(desktop) {
+    border-radius: 36px;
     flex-direction: row;
-    justify-content: space-between;
-  }
-}
-
-.features-list {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-
-  @include media(desktop) {
-    max-width: 560px;
+    justify-content: center;
+    align-items: start;
+    gap: 32px;
   }
 }
 
 .features-list-item {
+  border-radius: 26px;
+  padding: 40px 16px;
   display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: 16px;
-  width: 100%;
+  gap: 24px;
+  max-width: 225px;
 
   @include media(desktop) {
-  }
-}
-
-.features-item-number {
-  background: #ffd04e;
-  border-radius: 50px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  font-family: 'Baloo 2', sans-serif;
-  font-weight: 800;
-  font-size: 26px;
-  line-height: 0.65;
-  text-align: center;
-  color: #000;
-  min-width: 40px;
-  width: 40px;
-  height: 40px;
-
-  @include media(desktop) {
+    padding: 64px 16px;
   }
 }
 
 .features-item-text {
-  background: #fff;
-  border: 2px solid #513c07;
-  border-radius: 12px;
-  padding: 10px 14px;
-  font-family: 'Baloo 2', sans-serif;
+  font-family: 'Quicksand', sans-serif;
   font-weight: 500;
-  font-size: 18px;
-  line-height: 1.4;
-  color: #513902;
-  width: 100%;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: center;
+  color: #212121;
 
   @include media(desktop) {
+    font-size: 18px;
   }
 }
 
 .features-img {
-  margin-left: auto;
-  margin-right: auto;
-
   @include media(desktop) {
-    min-width: 640px;
-    margin: 0;
+  }
+}
+
+.features-img1 {
+  @include media(desktop) {
+  }
+}
+
+.features-img2 {
+  @include media(desktop) {
+  }
+}
+
+.features-img3 {
+  @include media(desktop) {
+  }
+}
+
+.features-img4 {
+  @include media(desktop) {
   }
 }

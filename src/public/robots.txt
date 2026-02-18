@@ -3,4 +3,4 @@ Disallow: /admin/
 Disallow: /private/
 Allow: /
 
-Sitemap: https://datrivo.site/sitemap.xml
+Sitemap: https://clickeno.site/sitemap.xml

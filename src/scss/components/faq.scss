@@ -1,4 +1,6 @@
 .faq-section {
+  background: #daf5e5;
+
   @include media(desktop) {
   }
 }
@@ -15,8 +17,8 @@
   background-size: cover;
 
   @include media(desktop) {
-    padding-top: 80px;
-    padding-bottom: 80px;
+    padding-top: 120px;
+    padding-bottom: 120px;
     max-width: 1440px;
     background-image: url(../img/faq/faq-bg-desk.jpg);
   }
@@ -24,6 +26,21 @@
 
 .faq-container {
   @include media(desktop) {
+  }
+}
+
+.faq-content-wrapper {
+  box-shadow: 8px 8px 16px 0 rgba(111, 111, 111, 0.25);
+  background: #fff;
+  border-radius: 26px;
+  padding: 40px 16px;
+
+  @include media(desktop) {
+    border-radius: 36px;
+    padding: 64px 40px;
+    max-width: 1088px;
+    margin-left: auto;
+    margin-right: auto;
   }
 }
 
@@ -49,10 +66,10 @@
 }
 
 .faq-list-item {
-  background: #fff;
-  border: 2px solid #513c07;
+  box-shadow: 8px 8px 16px 0 rgba(111, 111, 111, 0.25);
+  background: #daf5e5;
   border-radius: 12px;
-  padding: 18px 14px;
+  padding: 20px 16px;
   display: flex;
   flex-direction: column;
   overflow: hidden;
@@ -63,7 +80,7 @@
   transition: all 0.3s ease-in-out;
 
   @include media(desktop) {
-    max-width: 640px;
+    max-width: 506px;
   }
 }
 
@@ -77,14 +94,15 @@
 }
 
 .faq-btn-text {
-  font-family: 'Baloo 2', sans-serif;
+  font-family: 'Quicksand', sans-serif;
   font-weight: 500;
   font-size: 18px;
   line-height: 1.4;
-  color: #513902;
+  color: #444;
   text-align: left;
 
   @include media(desktop) {
+    font-size: 20px;
   }
 }
 
@@ -107,19 +125,20 @@
 }
 
 .faq-bottom-text {
-  font-family: 'Baloo 2', sans-serif;
+  font-family: 'Quicksand', sans-serif;
   font-weight: 500;
   font-size: 16px;
-  line-height: 1.4;
-  color: #513902;
-  max-width: 287px;
+  line-height: 1.5;
+  color: #585858;
+  max-width: 255px;
   max-height: 0;
   overflow: hidden;
   transition: all 0.3s ease-in-out;
   opacity: 0;
 
   @include media(desktop) {
-    max-width: 584px;
+    font-size: 18px;
+    max-width: 450px;
   }
 }
 

@@ -1,5 +1,5 @@
 .context-menu {
-  background: #03346e;
+  background: #345ec4;
   display: none;
   justify-content: center;
   width: 100%;
@@ -31,7 +31,7 @@
   justify-content: center;
   align-items: center;
   padding: 4px 8px;
-  font-family: 'Baloo 2', sans-serif;
+  font-family: 'Quicksand', sans-serif;
   font-weight: 500;
   font-size: 16px;
   line-height: 1.4;
@@ -40,7 +40,7 @@
   transition: color 0.3s ease-in-out;
 
   &:active {
-    color: #fc0;
+    color: #fcc101;
   }
 }
 

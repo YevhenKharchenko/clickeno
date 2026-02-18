@@ -1,5 +1,5 @@
 .footer {
-  background: #03346e;
+  background: #345ec4;
   padding-top: 60px;
   padding-bottom: 60px;
 
@@ -44,7 +44,7 @@
   transition: color 0.3s ease-in-out;
 
   @include media(desktop) {
-    font-size: 18px;
+    font-size: 20px;
   }
 
   &:hover,
@@ -61,5 +61,6 @@
   color: #fff;
 
   @include media(desktop) {
+    font-size: 20px;
   }
 }

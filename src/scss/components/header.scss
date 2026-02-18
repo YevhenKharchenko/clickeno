@@ -1,5 +1,5 @@
 .header {
-  background: #03346e;
+  background: #345ec4;
   padding: 6px 0;
   position: fixed;
   width: 100%;
@@ -46,7 +46,7 @@
 
 .nav-list-link {
   padding: 4px 8px;
-  font-family: 'Baloo 2', sans-serif;
+  font-family: 'Quicksand', sans-serif;
   font-weight: 500;
   font-size: 16px;
   line-height: 1.4;
@@ -61,7 +61,7 @@
   &:focus,
   &:active,
   &.active {
-    color: #fc0;
+    color: #fcc101;
   }
 }
 

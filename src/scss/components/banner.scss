@@ -1,5 +1,5 @@
 .cookie-banner-section {
-  background: #fff;
+  background: #e3f6fa;
   padding: 40px 16px;
   width: 100%;
   max-width: 375px;
@@ -35,7 +35,7 @@
   margin-bottom: 20px;
 
   @include media(desktop) {
-    font-size: 18px;
+    font-size: 20px;
     text-align: left;
     max-width: 808px;
     margin-bottom: 0;
@@ -60,7 +60,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #ffd04e;
+  background: #fcc101;
   padding: 16px 32px;
   border-radius: 12px;
   font-family: 'Baloo 2', sans-serif;
@@ -75,7 +75,7 @@
   &:hover,
   &:focus,
   &:active {
-    background: #e1b029;
+    background: #e6b000;
   }
 
   @include media(desktop) {
@@ -88,13 +88,13 @@
   align-items: center;
   justify-content: center;
   padding: 15px 31px;
-  border: 1px solid #292929;
+  border: 1px solid #444;
   border-radius: 12px;
   font-family: 'Baloo 2', sans-serif;
   font-weight: 500;
   font-size: 16px;
   line-height: 1.4;
-  color: #292929;
+  color: #444;
   width: 100%;
   max-width: 343px;
   transition:
@@ -104,7 +104,7 @@
   &:hover,
   &:focus,
   &:active {
-    background: #292929;
+    background: #444;
     color: #fff;
   }
 
